@@ -1,16 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Moawia Khdair | Data Analyst & Software Engineer</title>
-    <meta name="description" content="Portfolio of Moawia Khdair, a Data Analyst and Software Engineer specializing in Python, SQL, Power BI, and Excel.">
+    <meta name="description"
+        content="Portfolio of Moawia Khdair, a Data Analyst and Software Engineer specializing in Python, SQL, Power BI, and Excel.">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <nav class="glass">
         <div class="container nav-content">
@@ -32,7 +36,8 @@
                     <h2 class="sub-headline">Software Engineer & Data Enthusiast</h2>
                     <h1 class="main-headline">Moawia <span class="gradient-text">Khdair</span></h1>
                     <p class="hero-description">
-                        Transforming complex data into actionable insights. Specialized in Python, SQL, Power BI, and Excel. 
+                        Transforming complex data into actionable insights. Specialized in Python, SQL, Power BI, and
+                        Excel.
                         Engineering robust solutions with a software background.
                     </p>
                     <div class="hero-cta">
@@ -72,26 +77,81 @@
             </div>
         </section>
 
-        <!-- Projects Placeholder -->
+        <!-- Projects Section -->
         <section id="projects" class="projects">
             <div class="container">
                 <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
                 <div class="projects-grid">
-                    <div class="project-card glass">
-                        <div class="project-image"></div>
+                    <!-- Project 1: End to End PJ -->
+                    <div class="project-card glass" data-project="superstore">
+                        <div class="project-image"
+                            style="background-image: url('superstore_cleaning_thumb.png'); background-size: cover;">
+                        </div>
                         <div class="project-info">
-                            <h3>Project Name</h3>
-                            <p>Project description goes here. Brief explanation of the impact and tools used.</p>
+                            <h3>Global Superstore Analysis</h3>
+                            <p>End-to-end data pipeline from raw CSV cleaning to insights extraction.</p>
                             <div class="project-tags">
                                 <span>Python</span>
                                 <span>SQL</span>
+                                <span>Power BI</span>
                             </div>
                         </div>
                     </div>
-                    <!-- Repeat for more projects -->
+
+                    <!-- Project 2: Sales Dashboard -->
+                    <div class="project-card glass" data-project="dashboard">
+                        <div class="project-image"
+                            style="background-image: url('sales_dashboard_thumb.png'); background-size: cover;"></div>
+                        <div class="project-info">
+                            <h3>Sales Performance Dashboard</h3>
+                            <p>Interactive Power BI dashboard tracking KPIs and sales trends with DAX.</p>
+                            <div class="project-tags">
+                                <span>Power BI</span>
+                                <span>DAX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Inventory SQL -->
+                    <div class="project-card glass" data-project="inventory">
+                        <div class="project-image"
+                            style="background-image: url('inventory_sql_thumb.png'); background-size: cover;"></div>
+                        <div class="project-info">
+                            <h3>Inventory Management System</h3>
+                            <p>Relational database design for optimized stock tracking and ordering.</p>
+                            <div class="project-tags">
+                                <span>SQL Server</span>
+                                <span>Database Design</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Web Scraper -->
+                    <div class="project-card glass" data-project="scraper">
+                        <div class="project-image"
+                            style="background-image: url('web_scraper_thumb.png'); background-size: cover;"></div>
+                        <div class="project-info">
+                            <h3>Automated Web Data Scraper</h3>
+                            <p>Python script for automated market data collection and analysis.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>BeautifulSoup</span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
+
+        <!-- Project Detail Modal -->
+        <div id="project-modal" class="modal">
+            <div class="modal-content glass">
+                <span class="close-modal">&times;</span>
+                <div id="modal-body">
+                    <!-- Dynamic Content -->
+                </div>
+            </div>
+        </div>
 
         <!-- Contact Section -->
         <section id="contact" class="contact">
@@ -116,4 +176,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>

@@ -245,10 +245,58 @@ nav {
     height: 200px;
     background: linear-gradient(45deg, #1a1f26, #2d3640);
     position: relative;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.6s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+}
+
+[data-project="superstore"] .project-image {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+}
+
+[data-project="dashboard"] .project-image {
+    background: linear-gradient(135deg, #065f46, #10b981);
+}
+
+[data-project="inventory"] .project-image {
+    background: linear-gradient(135deg, #7c2d12, #f97316);
+}
+
+[data-project="scraper"] .project-image {
+    background: linear-gradient(135deg, #4c1d95, #8b5cf6);
+}
+
+/* Add icons as content for placeholders */
+[data-project="superstore"] .project-image::after {
+    content: '📊';
+}
+
+[data-project="dashboard"] .project-image::after {
+    content: '📈';
+}
+
+[data-project="inventory"] .project-image::after {
+    content: '🗄️';
+}
+
+[data-project="scraper"] .project-image::after {
+    content: '🕷️';
+}
+
+.project-card:hover .project-image {
+    transform: scale(1.05);
 }
 
 .project-info {
     padding: 1.5rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .project-tags {
@@ -289,6 +337,70 @@ nav {
     background: rgba(255, 255, 255, 0.03);
     padding: 1rem 2rem;
     border-radius: 50px;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(8px);
+}
+
+.modal-content {
+    position: relative;
+    margin: 5% auto;
+    padding: 2.5rem;
+    width: 80%;
+    max-width: 800px;
+    max-height: 85vh;
+    overflow-y: auto;
+    animation: modalIn 0.4s ease-out;
+}
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.close-modal {
+    position: absolute;
+    right: 1.5rem;
+    top: 1rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: var(--clr-text-muted);
+}
+
+.close-modal:hover {
+    color: var(--clr-primary);
+}
+
+.modal-body h2 {
+    margin-bottom: 1rem;
+    color: var(--clr-primary);
+}
+
+.modal-body ul {
+    margin-bottom: 1.5rem;
+    list-style: disc;
+    padding-left: 1.5rem;
+}
+
+.modal-body li {
+    margin-bottom: 0.5rem;
 }
 
 footer {
